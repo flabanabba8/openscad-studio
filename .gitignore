@@ -1,0 +1,26 @@
+# Generated outputs
+previews/*.png
+exports/*.stl
+exports/*.3mf
+exports/*.obj
+
+# Keep directory structure
+!previews/.gitkeep
+!exports/.gitkeep
+
+# Editor/OS
+.DS_Store
+Thumbs.db
+*.swp
+*~
+
+# OpenSCAD backup files
+*.scad~
+*.bak
+
+# Python venv
+.venv/
+
+# Local settings
+.claude/settings.local.json
+CLAUDE.local.md

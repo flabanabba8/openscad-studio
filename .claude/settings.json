@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Read",
+      "Glob",
+      "Grep",
+      "Bash(./scripts/render.sh *)",
+      "Bash(./scripts/setup.sh)",
+      "Bash(openscad *)",
+      "Bash(ls *)",
+      "Bash(git *)",
+      "Bash(wc *)",
+      "Bash(file *)",
+      "Bash(chmod +x *)"
+    ]
+  }
+}
