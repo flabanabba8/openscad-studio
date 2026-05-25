@@ -2,6 +2,12 @@
 
 Comprehensive reference for OpenSCAD language, CLI, and AI-assisted 3D modeling workflows.
 
+## Getting Started
+
+- [User Guide](user-guide.md) -- From idea to 3D print: how to describe what you need, answer design questions, and iterate
+- [Measurement Guide](measurement-guide.md) -- How to measure objects, choose tolerances, and communicate specifications
+- [Reference Dimensions](reference-dimensions.md) -- Standard sizes for fasteners, batteries, electronics, connectors, and common objects
+
 ## Language Reference
 
 - [Language Fundamentals](language-fundamentals.md) -- Data types, variables, operators, scope, special `$` variables
