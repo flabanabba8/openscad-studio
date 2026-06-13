@@ -24,3 +24,20 @@ Thumbs.db
 # Local settings
 .claude/settings.local.json
 CLAUDE.local.md
+# --- secrets & credentials (added by Claude) ---
+.env
+.env.*
+!.env.example
+!.env.sample
+*.key
+*.pem
+*.p12
+*.pfx
+id_rsa
+id_ed25519
+*service-account*.json
+*service_account*.json
+*credentials*.json
+gcp-*.json
+*.keystore
+.netrc

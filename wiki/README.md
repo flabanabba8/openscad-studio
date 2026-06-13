@@ -33,6 +33,7 @@ Comprehensive reference for OpenSCAD language, CLI, and AI-assisted 3D modeling 
 - [AI Integration Guide](ai-integration.md) -- Using OpenSCAD with LLMs, MCP servers, best practices, benchmarks
 - [3D Printing Workflow](3d-printing-workflow.md) -- Design-to-print pipeline, tolerances, parametric best practices
 - [Design Patterns](design-patterns.md) -- Common patterns for enclosures, snap fits, hinges, threads, ventilation
+- [CloakBrowser](cloakbrowser.md) -- Stealth browser for scraping bot-protected documentation and 3D model repositories
 
 ## Sources
 
